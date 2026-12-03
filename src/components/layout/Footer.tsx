@@ -33,6 +33,30 @@ export default function Footer() {
                 Tutorial
               </Link>
             </div>
+            <div className="flex flex-col gap-2">
+              <span className="font-ticket text-xs uppercase tracking-widest text-white/40">
+                Legal
+              </span>
+              <a
+                href="https://gdiacsa.com.mx/privacidad-cotizapp"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-body text-sm hover:text-white"
+              >
+                Aviso de privacidad
+              </a>
+              <a
+                href="https://gdiacsa.com.mx/terminos-cotizapp"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-body text-sm hover:text-white"
+              >
+                Términos
+              </a>
+              <Link href="/#contacto" className="font-body text-sm hover:text-white">
+                Soporte
+              </Link>
+            </div>
           </div>
         </div>
 

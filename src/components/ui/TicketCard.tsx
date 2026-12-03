@@ -44,9 +44,9 @@ export default function TicketCard({
         N.º {folio}
       </span>
       {icon && <div className="mt-3 text-brand-blue">{icon}</div>}
-      <h3 className="mt-3 line-clamp-2 font-heading text-lg font-bold text-ink">{title}</h3>
+      <h3 className="mt-3 font-heading text-lg font-bold text-ink">{title}</h3>
       {description && (
-        <p className="mt-2 line-clamp-3 font-body text-sm leading-relaxed text-ink/65">
+        <p className="mt-2 font-body text-sm leading-relaxed text-ink/65">
           {description}
         </p>
       )}

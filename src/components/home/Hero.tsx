@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import Folio from "@/components/ui/Folio";
 import Stamp from "@/components/ui/Stamp";
 import Stopwatch from "@/components/ui/Stopwatch";
+import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/stores";
 
 export default function Hero() {
   return (
@@ -17,16 +18,15 @@ export default function Hero() {
             <br /> gana la venta
           </h1>
           <p className="mt-6 max-w-md font-body text-lg text-ink/70">
-            Genera cotizaciones profesionales desde tu celular en minutos.
-            Mientras piensas la tuya, tu competencia ya mandó la suya — no
-            dejes que se te vaya el cliente.
+            Haz cotizaciones en PDF con tu logo, registra anticipos y controla
+            lo que te deben. Gratis para empezar y cotizas aun sin internet.
           </p>
           <div className="mt-8 flex flex-wrap items-end gap-4">
-            <div>
+            <div id="descargar" className="scroll-mt-28">
               <p className="font-body text-sm text-ink/60">Disponible en:</p>
               <div className="mt-2 flex flex-wrap items-center gap-3">
                 <a
-                  href="https://apps.apple.com/mx/app/id6802864250"
+                  href={APP_STORE_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -37,7 +37,7 @@ export default function Hero() {
                   />
                 </a>
                 <a
-                  href="https://play.google.com/store/apps/details?id=com.diacsa.cotizapppro"
+                  href={GOOGLE_PLAY_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                 >

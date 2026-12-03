@@ -4,7 +4,7 @@ import TicketCard from "@/components/ui/TicketCard";
 
 const REASONS = [
   {
-    folio: "005",
+    folio: "101",
     icon: Zap,
     title: "Ganas la venta primero",
     description:
@@ -12,7 +12,7 @@ const REASONS = [
     rotate: "md:-rotate-1",
   },
   {
-    folio: "006",
+    folio: "102",
     icon: Handshake,
     title: "Más confianza, más cierres",
     description:
@@ -20,7 +20,7 @@ const REASONS = [
     rotate: "",
   },
   {
-    folio: "007",
+    folio: "103",
     icon: UserCheck,
     title: "No se te va ningún cliente",
     description:

@@ -7,31 +7,31 @@ import CobrosShowcase from "@/components/showcases/CobrosShowcase";
 
 const FEATURES = [
   {
-    folio: "008",
+    folio: "104",
     media: <CotizacionShowcase />,
-    title: "Crear cotizaciones",
-    description: "Arma cotizaciones profesionales en minutos, con tu catálogo a la mano.",
+    title: "Cotiza sin señal",
+    description: "Arma tu cotización en la obra, aun sin internet.",
     rotate: "md:-rotate-1",
   },
   {
-    folio: "009",
+    folio: "105",
     media: <PdfShareShowcase />,
-    title: "Exportar PDF / JPG",
-    description: "Envíalas listas para WhatsApp o correo, sin depender de otra app.",
+    title: "PDF con tu logo",
+    description: "Mándala por WhatsApp o correo en segundos.",
     rotate: "",
   },
   {
-    folio: "010",
+    folio: "106",
     media: <ClientesShowcase />,
-    title: "Gestión de clientes",
-    description: "Guarda datos de tus clientes y encuentra cotizaciones pasadas al toque.",
+    title: "Tus clientes a la mano",
+    description: "Guárdalos o impórtalos de tus contactos.",
     rotate: "md:rotate-1",
   },
   {
-    folio: "011",
+    folio: "107",
     media: <CobrosShowcase />,
-    title: "Cobros",
-    description: "Registra abonos y da seguimiento a cada pago, sin perder el hilo de quién te debe qué.",
+    title: "Cuentas claras",
+    description: "Registra abonos y ve cuánto te deben.",
     rotate: "md:-rotate-1",
   },
 ];
@@ -45,7 +45,7 @@ export default function Features() {
           Todo lo que necesitas para cotizar
         </h2>
 
-        <div className="mt-14 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4 lg:gap-8">
+        <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           {FEATURES.map((feature, i) => (
             <TicketCard
               key={feature.folio}

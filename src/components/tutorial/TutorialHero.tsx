@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Folio from "@/components/ui/Folio";
+import StoreLink from "@/components/ui/StoreLink";
 import { TUTORIAL_SECTIONS } from "./tutorialSections";
 
 function scrollToSection(id: string) {
@@ -51,14 +52,11 @@ export default function TutorialHero() {
           >
             Empezar el recorrido
           </button>
-          <a
-            href="https://play.google.com/store"
-            target="_blank"
-            rel="noopener noreferrer"
+          <StoreLink
             className="rounded-full border-2 border-ink/15 px-7 py-3.5 font-body text-sm font-bold text-ink transition-colors hover:border-ink/30"
           >
             Descargar app
-          </a>
+          </StoreLink>
         </motion.div>
       </div>
     </section>

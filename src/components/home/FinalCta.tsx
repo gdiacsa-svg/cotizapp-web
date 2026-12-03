@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Stamp from "@/components/ui/Stamp";
+import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/stores";
 
 export default function FinalCta() {
   return (
@@ -21,14 +22,22 @@ export default function FinalCta() {
         </p>
 
         <div className="mt-10 flex flex-col items-center gap-8 sm:flex-row sm:justify-center">
-          <a
-            href="https://play.google.com/store"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 font-body text-base font-bold text-ink shadow-lg transition-transform hover:scale-105"
-          >
-            Descargar en Google Play
-          </a>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+              <img
+                src="/App_Store.png"
+                alt="Descárgalo en App Store"
+                className="h-12 w-auto"
+              />
+            </a>
+            <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer">
+              <img
+                src="/GooglePlay.png"
+                alt="Disponible en Google Play"
+                className="h-12 w-auto"
+              />
+            </a>
+          </div>
           <Stamp text="Gratis" subtext="Descárgala hoy" color="green" rotate={-8} />
         </div>
       </div>

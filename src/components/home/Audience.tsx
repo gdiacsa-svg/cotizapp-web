@@ -8,6 +8,9 @@ import {
   Plug,
   Handshake,
   Briefcase,
+  Zap,
+  AirVent,
+  Cctv,
 } from "lucide-react";
 import Folio from "@/components/ui/Folio";
 
@@ -18,6 +21,9 @@ const AUDIENCE = [
   { icon: Plug, label: "Instaladores" },
   { icon: Handshake, label: "Vendedores" },
   { icon: Briefcase, label: "Freelancers" },
+  { icon: Zap, label: "Electricistas" },
+  { icon: AirVent, label: "Técnicos de A/C" },
+  { icon: Cctv, label: "Instaladores de CCTV y alarmas" },
 ];
 
 export default function Audience() {
@@ -33,7 +39,7 @@ export default function Audience() {
           cotizaciones en la computadora.
         </p>
 
-        <div className="mt-12 flex flex-wrap gap-4">
+        <div className="mt-12 grid gap-3 sm:grid-cols-3 sm:gap-4">
           {AUDIENCE.map((item, i) => (
             <motion.div
               key={item.label}
@@ -43,7 +49,7 @@ export default function Audience() {
               transition={{ duration: 0.4, delay: i * 0.06 }}
               className="flex items-center gap-2.5 rounded-md border border-dashed border-ink/20 bg-paper px-5 py-3"
             >
-              <item.icon className="h-5 w-5 text-brand-blue" strokeWidth={1.75} />
+              <item.icon className="h-5 w-5 shrink-0 text-brand-blue" strokeWidth={1.75} />
               <span className="font-body text-sm font-semibold text-ink/80">
                 {item.label}
               </span>

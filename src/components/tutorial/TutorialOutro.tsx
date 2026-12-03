@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import Stamp from "@/components/ui/Stamp";
+import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/stores";
 
 export default function TutorialOutro() {
   return (
@@ -23,13 +24,19 @@ export default function TutorialOutro() {
 
         <div className="mt-9 flex flex-col items-center gap-8 sm:flex-row sm:justify-center">
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <a
-              href="https://play.google.com/store"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 rounded-full bg-white px-7 py-3.5 font-body text-sm font-bold text-ink shadow-lg transition-transform hover:scale-105"
-            >
-              Descargar en Google Play
+            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+              <img
+                src="/App_Store.png"
+                alt="Descárgalo en App Store"
+                className="h-12 w-auto"
+              />
+            </a>
+            <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer">
+              <img
+                src="/GooglePlay.png"
+                alt="Disponible en Google Play"
+                className="h-12 w-auto"
+              />
             </a>
             <Link
               href="/planes"

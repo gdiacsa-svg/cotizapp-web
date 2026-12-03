@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Check } from "lucide-react";
 import Stamp from "@/components/ui/Stamp";
+import StoreLink from "@/components/ui/StoreLink";
 
 type Billing = "mensual" | "anual";
 
@@ -85,14 +86,11 @@ export default function PlanesPricingCards() {
                 </li>
               ))}
             </ul>
-            <a
-              href="https://play.google.com/store"
-              target="_blank"
-              rel="noopener noreferrer"
+            <StoreLink
               className="mt-8 block rounded-full border-2 border-ink/15 px-6 py-3 text-center font-body text-sm font-bold text-ink transition-colors hover:border-ink/30"
             >
               Empezar gratis
-            </a>
+            </StoreLink>
           </motion.div>
 
           <motion.div
@@ -138,14 +136,11 @@ export default function PlanesPricingCards() {
                 </li>
               ))}
             </ul>
-            <a
-              href="https://play.google.com/store"
-              target="_blank"
-              rel="noopener noreferrer"
+            <StoreLink
               className="mt-8 block rounded-full bg-brand-blue px-6 py-3 text-center font-body text-sm font-bold text-white shadow-lg shadow-brand-blue/20 transition-transform hover:scale-105"
             >
               Probar Pro
-            </a>
+            </StoreLink>
           </motion.div>
         </div>
       </div>

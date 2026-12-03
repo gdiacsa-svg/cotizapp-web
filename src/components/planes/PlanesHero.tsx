@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Folio from "@/components/ui/Folio";
+import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/stores";
 
 export default function PlanesHero() {
   return (
@@ -31,7 +32,7 @@ export default function PlanesHero() {
           <p className="font-body text-sm text-ink/60">Disponible en:</p>
           <div className="mt-2 flex flex-wrap items-center justify-center gap-3">
             <a
-              href="https://apps.apple.com/mx/app/id6802864250"
+              href={APP_STORE_URL}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -42,7 +43,7 @@ export default function PlanesHero() {
               />
             </a>
             <a
-              href="https://play.google.com/store/apps/details?id=com.diacsa.cotizapppro"
+              href={GOOGLE_PLAY_URL}
               target="_blank"
               rel="noopener noreferrer"
             >
