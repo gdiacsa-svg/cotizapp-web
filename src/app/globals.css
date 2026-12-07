@@ -41,3 +41,93 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* /planes: animaciones del carrusel, solo móvil y si no se pidió reducir movimiento */
+.shimmer {
+  display: none;
+}
+
+@media (max-width: 767.98px) and (prefers-reduced-motion: no-preference) {
+  .nudge-left {
+    animation: nudge-left 1.2s ease-in-out infinite;
+  }
+  .nudge-right {
+    animation: nudge-right 1.2s ease-in-out infinite;
+  }
+  .chevron-glow {
+    animation: chevron-glow 1.2s ease-in-out infinite backwards;
+  }
+  .chevron-glow-next {
+    animation-delay: 0.2s;
+  }
+  .arrow-pop {
+    animation: arrow-pop 250ms ease-out;
+  }
+  .swipe-finger {
+    animation: swipe-finger 1.8s ease-in-out infinite;
+  }
+  .swipe-hint {
+    animation: swipe-hint 900ms ease-in-out 500ms;
+  }
+  .badge-pop {
+    animation: badge-pop 450ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .shimmer {
+    display: block;
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: inherit;
+    pointer-events: none;
+  }
+  .shimmer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, transparent 35%, color-mix(in srgb, var(--color-brand-blue) 12%, transparent) 50%, transparent 65%);
+    transform: translateX(-100%);
+    animation: shimmer 5s ease-in-out infinite;
+  }
+}
+
+/* Escritorio: conserva el desvanecido del precio al cambiar de periodo */
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  .price-fade {
+    animation: price-fade 200ms ease-out;
+  }
+}
+
+@keyframes swipe-hint {
+  50% { translate: -40px 0; }
+}
+@keyframes badge-pop {
+  0% { scale: 0.6; }
+  100% { scale: 1; }
+}
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  24%, 100% { transform: translateX(100%); }
+}
+@keyframes price-fade {
+  from { translate: 0 6px; opacity: 0; }
+}
+@keyframes nudge-left {
+  50% { translate: -6px 0; }
+}
+@keyframes nudge-right {
+  50% { translate: 6px 0; }
+}
+@keyframes chevron-glow {
+  0%, 70%, 100% { opacity: 0.5; }
+  30% { opacity: 1; }
+}
+@keyframes arrow-pop {
+  0% { scale: 0.9; }
+  100% { scale: 1; }
+}
+@keyframes swipe-finger {
+  0% { translate: 8px 0; opacity: 0; }
+  20% { opacity: 1; }
+  70% { translate: -8px 0; opacity: 1; }
+  100% { translate: -8px 0; opacity: 0; }
+}
