@@ -61,6 +61,7 @@ export default function RootLayout({
   return (
     <html
       lang="es-MX"
+      data-scroll-behavior="smooth"
       className={`${montserrat.variable} ${inter.variable} ${plexMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-body text-ink">

@@ -53,7 +53,8 @@ export default function Hero() {
               </div>
             </div>
             <Link
-              href="/planes"
+              href="/planes#planes"
+              onClick={() => trackEvent("view_plans_click", { location: "hero" })}
               className="rounded-full border-2 border-ink/15 px-7 py-3.5 font-body text-sm font-bold text-ink transition-colors hover:border-ink/30"
             >
               Ver planes

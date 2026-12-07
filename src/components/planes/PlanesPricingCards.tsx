@@ -37,8 +37,8 @@ export default function PlanesPricingCards() {
   const [billing, setBilling] = useState<Billing>("mensual");
 
   return (
-    <section className="bg-white">
-      <div className="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-20">
+    <section id="planes" className="scroll-mt-16 overflow-x-clip bg-white">
+      <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-20">
         <div className="flex justify-center">
           <div className="inline-flex items-center gap-1 rounded-full border border-ink/15 bg-paper p-1">
             {(["mensual", "anual"] as Billing[]).map((b) => (
@@ -65,7 +65,11 @@ export default function PlanesPricingCards() {
           </div>
         </div>
 
-        <div className="mt-10 grid gap-8 md:grid-cols-2">
+        <p aria-live="polite" className="mt-3 text-center font-body text-xs text-ink/60 md:hidden">
+          Pro: {PRICE[billing].amount} {PRICE[billing].suffix} · ver abajo ↓
+        </p>
+
+        <div className="mt-6 grid gap-8 sm:mt-10 md:grid-cols-2">
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}

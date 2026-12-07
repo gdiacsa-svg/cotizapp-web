@@ -6,6 +6,7 @@ import { Check } from "lucide-react";
 import Folio from "@/components/ui/Folio";
 import Stamp from "@/components/ui/Stamp";
 import StoreLink from "@/components/ui/StoreLink";
+import { trackEvent } from "@/lib/analytics";
 
 const FREE_ITEMS = [
   "Cotizaciones semanales limitadas",
@@ -98,7 +99,11 @@ export default function Pricing() {
         </div>
 
         <p className="mt-8 text-center">
-          <Link href="/planes" className="font-body text-sm font-semibold text-brand-blue hover:underline">
+          <Link
+            href="/planes#planes"
+            onClick={() => trackEvent("view_plans_click", { location: "home_pricing" })}
+            className="font-body text-sm font-semibold text-brand-blue hover:underline"
+          >
             Ver comparación completa de planes →
           </Link>
         </p>

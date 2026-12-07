@@ -42,7 +42,8 @@ export default function TutorialOutro() {
               />
             </a>
             <Link
-              href="/planes"
+              href="/planes#planes"
+              onClick={() => trackEvent("view_plans_click", { location: "tutorial_outro" })}
               className="inline-flex items-center gap-3 rounded-full border-2 border-white/20 px-7 py-3.5 font-body text-sm font-bold text-white transition-colors hover:border-white/40"
             >
               Ver planes
