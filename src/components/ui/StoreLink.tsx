@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore, type ReactNode } from "react";
+import { trackEvent } from "@/lib/analytics";
 import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/stores";
 
 // En computadora (o mientras no se sabe el dispositivo) lleva a los badges
@@ -24,9 +25,11 @@ const subscribe = () => () => {};
 
 export default function StoreLink({
   className,
+  location,
   children,
 }: {
   className?: string;
+  location?: string;
   children: ReactNode;
 }) {
   // En el servidor y durante la hidratación React usa getServerSnapshot
@@ -40,7 +43,13 @@ export default function StoreLink({
 
   if (platform === "desktop") {
     return (
-      <a href={DOWNLOAD_ANCHOR} className={className}>
+      <a
+        href={DOWNLOAD_ANCHOR}
+        className={className}
+        onClick={() =>
+          trackEvent("store_click", { store: "desktop_anchor", location: location ?? "unknown" })
+        }
+      >
         {children}
       </a>
     );
@@ -52,6 +61,12 @@ export default function StoreLink({
       target="_blank"
       rel="noopener noreferrer"
       className={className}
+      onClick={() =>
+        trackEvent("store_click", {
+          store: platform === "ios" ? "app_store" : "google_play",
+          location: location ?? "unknown",
+        })
+      }
     >
       {children}
     </a>

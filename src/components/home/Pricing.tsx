@@ -53,6 +53,7 @@ export default function Pricing() {
               ))}
             </ul>
             <StoreLink
+ location="pricing_free"
               className="mt-8 block rounded-full border-2 border-ink/15 px-6 py-3 text-center font-body text-sm font-bold text-ink transition-colors hover:border-ink/30"
             >
               Empezar gratis
@@ -88,6 +89,7 @@ export default function Pricing() {
               ))}
             </ul>
             <StoreLink
+ location="pricing_pro"
               className="mt-8 block rounded-full bg-brand-blue px-6 py-3 text-center font-body text-sm font-bold text-white shadow-lg shadow-brand-blue/20 transition-transform hover:scale-105"
             >
               Probar Pro

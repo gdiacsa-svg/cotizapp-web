@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Folio from "@/components/ui/Folio";
+import { trackEvent } from "@/lib/analytics";
 import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/stores";
 
 export default function PlanesHero() {
@@ -33,6 +34,7 @@ export default function PlanesHero() {
           <div className="mt-2 flex flex-wrap items-center justify-center gap-3">
             <a
               href={APP_STORE_URL}
+ onClick={() => trackEvent("store_click", { store: "app_store", location: "planes_hero" })}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -44,6 +46,7 @@ export default function PlanesHero() {
             </a>
             <a
               href={GOOGLE_PLAY_URL}
+ onClick={() => trackEvent("store_click", { store: "google_play", location: "planes_hero" })}
               target="_blank"
               rel="noopener noreferrer"
             >

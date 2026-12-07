@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import Nav from "@/components/layout/Nav";
 import Footer from "@/components/layout/Footer";
+import AnalyticsScripts from "@/components/layout/AnalyticsScripts";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -67,6 +68,7 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <Analytics />
+        <AnalyticsScripts />
       </body>
     </html>
   );

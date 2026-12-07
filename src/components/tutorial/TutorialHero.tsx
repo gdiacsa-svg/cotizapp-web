@@ -53,6 +53,7 @@ export default function TutorialHero() {
             Empezar el recorrido
           </button>
           <StoreLink
+ location="tutorial_hero"
             className="rounded-full border-2 border-ink/15 px-7 py-3.5 font-body text-sm font-bold text-ink transition-colors hover:border-ink/30"
           >
             Descargar app

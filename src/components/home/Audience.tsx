@@ -1,5 +1,6 @@
 "use client";
 
+import { trackEvent } from "@/lib/analytics";
 import {
   useEffect,
   useRef,
@@ -189,6 +190,7 @@ export default function Audience() {
   }, [auto, inView, hovering, reducedMotion]);
 
   function choose(i: number) {
+    trackEvent("trade_select", { trade: TRADES[i].label });
     setSelected(i);
     setAuto(false);
   }

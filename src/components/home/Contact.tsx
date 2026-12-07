@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { trackEvent } from "@/lib/analytics";
 import { Loader2 } from "lucide-react";
 import Folio from "@/components/ui/Folio";
 import Stamp from "@/components/ui/Stamp";
@@ -39,12 +40,15 @@ export default function Contact() {
       const data = await res.json();
       if (data.success) {
         setStatus("success");
+        trackEvent("contact_submit");
         form.reset();
       } else {
         setStatus("error");
+        trackEvent("contact_error");
       }
     } catch {
       setStatus("error");
+      trackEvent("contact_error");
     }
   }
 

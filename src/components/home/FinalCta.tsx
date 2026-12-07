@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Stamp from "@/components/ui/Stamp";
+import { trackEvent } from "@/lib/analytics";
 import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/stores";
 
 export default function FinalCta() {
@@ -23,14 +24,16 @@ export default function FinalCta() {
 
         <div className="mt-10 flex flex-col items-center gap-8 sm:flex-row sm:justify-center">
           <div className="flex flex-wrap items-center justify-center gap-3">
-            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+            <a href={APP_STORE_URL}
+ onClick={() => trackEvent("store_click", { store: "app_store", location: "final_cta" })} target="_blank" rel="noopener noreferrer">
               <img
                 src="/App_Store.png"
                 alt="Descárgalo en App Store"
                 className="h-12 w-auto"
               />
             </a>
-            <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer">
+            <a href={GOOGLE_PLAY_URL}
+ onClick={() => trackEvent("store_click", { store: "google_play", location: "final_cta" })} target="_blank" rel="noopener noreferrer">
               <img
                 src="/GooglePlay.png"
                 alt="Disponible en Google Play"
