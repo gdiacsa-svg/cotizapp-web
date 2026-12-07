@@ -13,6 +13,10 @@ const ROWS = [
   { label: "Módulo de Cobros", free: false, pro: true },
   { label: "KPI de cobros en Inicio", free: false, pro: true },
   { label: "Estado de cuenta por cliente", free: false, pro: true },
+  { label: "Comprobante de abono en PDF", free: false, pro: true },
+  { label: "Gráfica de avance de cobro", free: false, pro: true },
+  { label: "Datos bancarios para enviar por WhatsApp", free: false, pro: true },
+  { label: "Bloqueo con huella", free: false, pro: true },
   { label: "Respaldo de base de datos", free: false, pro: true },
   { label: "Restauración de datos", free: false, pro: true },
 ];

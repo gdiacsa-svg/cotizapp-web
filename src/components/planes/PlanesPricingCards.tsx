@@ -23,6 +23,8 @@ const PRO_ITEMS = [
   "Módulo de Cobros completo",
   "KPI de cobros en Inicio",
   "Estado de cuenta por cliente",
+  "Datos bancarios y comprobante de abono en PDF",
+  "Bloqueo con huella",
   "Respaldo y restauración de base de datos",
 ];
 
